@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Build files
+build/
+dist/
+*.spec
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Installer/output files
+*.exe
+*.msix
+*.msixbundle
+
+# Certificates / private keys
+*.pfx
+*.cer
+*.key
+
+# FileNest local user data
+FileNest_settings.json
+FileNest_action_history.json
+FileNest_undo_log.json
