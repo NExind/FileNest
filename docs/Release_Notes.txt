@@ -1,0 +1,18 @@
+FileNest v3.0 Release Notes
+
+FileNest is a smart file organizer for Windows.
+
+Main features:
+- Organize files into categories
+- Custom rules manager
+- Duplicate file finder
+- Move duplicate extras to review folder
+- Undo history and undo safety
+- Visual folder preview
+- Export scan reports
+- Settings and tools window
+
+Notes:
+- FileNest does not delete user files automatically.
+- Duplicate handling moves extra copies to a review folder instead of deleting them.
+- Undo works best when files are not manually moved or deleted outside FileNest after an action.
